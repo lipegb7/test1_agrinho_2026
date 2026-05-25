@@ -1,0 +1,9 @@
+h1{font-size: 200%;
+    color: blueviolet;
+}
+h1{border-style: double;
+border-color: rgb(27, 4, 4);
+border-width: 6px;}
+#Horta1 {margin-left: 20%;
+        width: 60%;
+}
